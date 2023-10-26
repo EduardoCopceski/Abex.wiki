@@ -1,7 +1,8 @@
-TEXTO PARA INSERIR NA NOVA PÁGINA
+ # Universidade Comunitária da Região de Chapecó – Unochapecó
+ # Ciência da Computação / Sistemas de Informação
 
 #  SustenTrade
-Roteiro para especificação de requisitos.
+
 
 # Equipe 
 Eduardo Copceski
