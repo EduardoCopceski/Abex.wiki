@@ -6,7 +6,6 @@
 
 # Equipe 
 Eduardo Copceski
-Bernardo Elias Dal Agnol 
 Everton Cerizolli Damo, 
 Geriton Lucas De Witt
 
@@ -152,3 +151,41 @@ A análise de UCP é uma técnica utilizada para estimar o escopo do produto e o
 ![8b94bfd1-fe18-4c5b-9cca-07a5e73a3a56](https://github.com/EduardoCopceski/Abex/assets/142616819/ae5bd9fe-8330-40d0-9daf-f76e4a34e951)
 ![c47f080d-07ab-45fa-95be-2c15c56d6bca](https://github.com/EduardoCopceski/Abex/assets/142616819/3e873fce-cb54-48ca-b5f7-cb0a62a21ce5)
 ![Captura de tela 2023-10-26 200753](https://github.com/EduardoCopceski/Abex/assets/142616819/6e46b6f8-a87e-4c12-afe7-930d86c89e89)
+ 
+## 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+![mm (1)](https://github.com/EduardoCopceski/Engenharia/assets/142616819/174d7d23-efab-4907-9e0f-59b1d282b5e7)
+ator "comprador" o comprador ator "Administrador" o admin
+left to right direction skinparam packageStyle rect
+rectangle Sistema {  --> (LogIn) Comprador --> (VisualizarMateriaisDoProduto) Comprador --> (ConfigurarCompra) Comprador --> (ConfirmarPagamento) Comprador --> SepararCompra) Comprador --> (EnviarProduto) Comprador --> (ConfirmarEntrega)
+admin --> (GerenciarComprador) admin --> (ConfirmarPagamento) admin 
+-->(MonitorarEntrega  }
+@enduml
+
+## 2.2.4 Modelo de dominio
+![WhatsApp Image 2023-12-06 at 09 17 10](https://github.com/EduardoCopceski/Engenharia/assets/142616819/3998e094-3d7f-4043-be1b-0402a0a961e5)
+
+
+## Modelo de classes de analise
+![WhatsApp Image 2023-12-06 at 15 32 50](https://github.com/EduardoCopceski/Engenharia/assets/142616819/8bf9b872-5b19-49c3-ac73-b898f4e4bfd3)
+ class Usuario {- ID_Usuario : int - Nome : String - Email : int - Senha : String - Endereço : String
+ class Admin - ID_Admin : int - Nome : String - ContaBancaria : String - CorreioEletronico : String
+ class Sistema - usuario : List<Usuario,?> - admin : List<vendedor,?>
+
++ iniciarSessão(usuarios : int) : boolean
++ verificarMateriaisDisponiveis() : List<Materiais>
++ confirmarProduto(UsuarioCliente : int, progresso : Progresso) : void
++ escolherFormaDePagamento(UsuarioCliente : int, progresso : Progresso) : void
++ registrarCompra(adminVendedor : int progresso: Progresso) : void
++ ConfirmarPagamento(adminVendedor : int progresso: Progresso) : void
++ enviarPedido(adminVendedor : int) : int
++ confirmarEntrega(UsuarioCliente : int) : int
++ adicionarUsuario(usuario : Usuario) : void
++ eliminarUsuario(UsarioCliente : int) : void
++ adicionarAdmin(admin : Vendedor) : void
++ eliminarAdmin(adminVendedor : int) : void
+
+class Usuario - ID_Usuario : int - Nome : String - Email : int - Senha : String - Endereço : String
+Class Admin  - ID_Admin : int - Nome : String - ContaBancaria : String - CorreioEletronico : String
+Class Compra  - NumeroPedido : int - NotaFiscal : int
+Usuario --*Pedido Usuario -- Produto Admin *-- "1" Usuario Sistema *-- "1" Admin sistema *--"1" Compra
+@enduml
