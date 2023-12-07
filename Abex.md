@@ -189,3 +189,5 @@ Class Admin  - ID_Admin : int - Nome : String - ContaBancaria : String - Correio
 Class Compra  - NumeroPedido : int - NotaFiscal : int
 Usuario --*Pedido Usuario -- Produto Admin *-- "1" Usuario Sistema *-- "1" Admin sistema *--"1" Compra
 @enduml
+
+![17f6ed1f-b5d8-45aa-8303-3f461c5b238c](https://github.com/EduardoCopceski/Abex/assets/142616819/991c5a1b-229d-41b7-994a-58f438b068cf)
