@@ -190,4 +190,6 @@ Class Compra  - NumeroPedido : int - NotaFiscal : int
 Usuario --*Pedido Usuario -- Produto Admin *-- "1" Usuario Sistema *-- "1" Admin sistema *--"1" Compra
 @enduml
 
+![32cc5041-a2d9-4ffa-a157-a6f09f9d9c8d](https://github.com/EduardoCopceski/Abex/assets/142616819/ebf630a9-3180-42d5-a8de-4cdbc4dadbce)
+
 ![17f6ed1f-b5d8-45aa-8303-3f461c5b238c](https://github.com/EduardoCopceski/Abex/assets/142616819/991c5a1b-229d-41b7-994a-58f438b068cf)
