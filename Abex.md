@@ -8,6 +8,7 @@
 Eduardo Copceski
 Everton Cerizolli Damo, 
 Geriton Lucas De Witt
+Bernardo Dal Agnol
 
 Radamés Pereira
 Monica Tissiani De Toni Pereira
