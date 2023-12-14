@@ -193,4 +193,5 @@ Usuario --*Pedido Usuario -- Produto Admin *-- "1" Usuario Sistema *-- "1" Admin
 
 ![32cc5041-a2d9-4ffa-a157-a6f09f9d9c8d](https://github.com/EduardoCopceski/Abex/assets/142616819/ebf630a9-3180-42d5-a8de-4cdbc4dadbce)
 
-![17f6ed1f-b5d8-45aa-8303-3f461c5b238c](https://github.com/EduardoCopceski/Abex/assets/142616819/991c5a1b-229d-41b7-994a-58f438b068cf)
+![Apresentação de Negócios Estudo de Caso e Relatório Empresarial Simples e Minimalista Verde-oliva Branco](https://github.com/EduardoCopceski/Abex/assets/142616819/57af08be-5ede-45f2-ab08-772248d2b326)
+
